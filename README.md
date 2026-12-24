@@ -1,44 +1,34 @@
-### Hi, I'm Aditya Singh 👋
+### Aditya Singh
 
-**AI/ML Specialist Solutions Architect at AWS** — I build **auditable, production agentic AI for high-stakes decisions** in the public sector and education.
+Senior AI/ML Specialist Solutions Architect at Amazon Web Services. I help US public sector and education put AI agents into production: state and local government, K-12, higher ed, and the EdTech and GovTech companies that serve them, when the data is sensitive and mistakes matter.
 
-My focus is the hard part of applied GenAI: not the demo, but making agentic systems **trustworthy, explainable, and safe to ship** in regulated environments (education, government, healthcare) where every decision needs a reason and an audit trail.
+#### Published work
 
-🔭 **What I work on**
-* Production agentic AI (Strands Agents, Amazon Bedrock, AgentCore)
-* Correctness-gated validation for AI-assisted systems, making AI output provably safe to ship
-* Domain-specific classification with web-grounded reasoning and citations
-* Knowledge-graph-grounded RAG for public sector and higher education
+- [Building AI agents for domain-specific classification at scale](https://aws.amazon.com/blogs/publicsector/building-ai-agents-for-domain-specific-classification-at-scale/), AWS Public Sector Blog, July 2026. With Kiran Dongara.
+- [University of California Los Angeles delivers an immersive theater experience with AWS generative AI services](https://aws.amazon.com/blogs/machine-learning/university-of-california-los-angeles-delivers-an-immersive-theater-experience-with-aws-generative-ai-services/), AWS Machine Learning Blog, November 2025. Co-author.
 
-📝 **Published work** ([AWS author page](https://aws.amazon.com/blogs/machine-learning/author/adilyfe/))
-* [Building AI agents for domain-specific classification at scale](https://aws.amazon.com/blogs/publicsector/building-ai-agents-for-domain-specific-classification-at-scale/) — AWS Public Sector Blog, 2026
-* [UCLA delivers an immersive theater experience with AWS generative AI services](https://aws.amazon.com/blogs/machine-learning/university-of-california-los-angeles-delivers-an-immersive-theater-experience-with-aws-generative-ai-services/) — AWS Machine Learning Blog, 2025 (lead author)
+AWS author pages: [Public Sector Blog](https://aws.amazon.com/blogs/publicsector/author/adityasingh/), [Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/author/adilyfe/)
 
-🛠️ **Selected projects**
-* [sample-agentic-ai-powered-complex-data-normalization](https://github.com/aws-samples/sample-agentic-ai-powered-complex-data-normalization) (aws-samples) — agentic classification system that maps unstructured domain text to standardized codes with explainability, confidence scoring, verified citations, and built-in human review routing; built on Strands Agents, Amazon Bedrock, and AgentCore
-* [AI-Agents-for-Education](https://github.com/aws-samples/AI-Agents-for-Education) (aws-samples) — reusable agentic-AI patterns for education, adopted in production by multiple universities
-* Peer reviewer, SciPy Proceedings
+#### Open source
 
-🎤 **Speaking & workshops**
+- [Agentic AI for complex data normalization](https://github.com/aws-samples/sample-agentic-ai-powered-complex-data-normalization): code for the classification article. It maps free text to standard codes, checks its citations, scores its confidence and sends uncertain cases to a person.
+- [AI Agents for Education](https://github.com/aws-samples/AI-Agents-for-Education), contributor: I wrote the [Strands Agents version](https://github.com/aws-samples/AI-Agents-for-Education/pull/9).
 
-*2026*
-* [IEEE ICAD 2026](https://ieee-icad.org/icad-workshop-061126/) — Workshop lead: *Hands-On Generative AI: Building Applications with Amazon Bedrock and SageMaker Studio*, Boston College
-* [AWS Summit Washington, DC 2026](https://aws.amazon.com/events/summits/washington-dc/agenda/) — DVT402 session
-* [AWS Summit Washington, DC 2026](https://aws.amazon.com/events/summits/washington-dc/agenda/) — AIM310 Builders' Session: *Optimize Your Cloud Investment with Amazon Bedrock*
-* [Notre Dame Amplify & Elevate IT Retreat 2026](https://itinsights.nd.edu/events-and-meetings/it-retreat/amplify-and-elevate-2026/agenda/) — two AWS sessions: *Hands-On with Kiro, the Agentic Coding Platform from AWS* and *Using GenAI for Data Preparation*
-* [Harvard IT Summit 2026](https://community.harvard.edu/) — speaker, June 10, 2026, Memorial Hall, Cambridge
-* [CSA Boston](https://www.meetup.com/cloud-security-alliance-csa-boston/) — AI & agentic systems session
-* [URI CS Connect Day](https://cs-uri-edu.github.io/cs-connect-day/#/program) — panelist, *How AI Is Reshaping Hiring & Tech Workforce*, September 18, 2026
-* [AWS Georgia Public Sector Innovation Day](https://carahevents.carahsoft.com/Event/Details/750567-effectual) — speaker, College Football Hall of Fame, Atlanta, May 12, 2026 (Carahsoft/AWS)
-* [AWS Innovate: State of New York](https://aws-innovate-state-of-newyork.splashthat.com/) — AIML track speaker, October 2026
+#### Selected talks
 
-*2025*
-* AWS Summit Washington, DC 2025 — EDU310: higher education AI session
+- Upcoming, January 27, 2027: [From Chatbot to AI Agent: What It Takes to Serve Residents at Scale](https://webinars.govtech.com/From-Chatbot-to-AI-Agent:-What-It-Takes-to-Serve-Residents-at-Scale-145204), Government Technology webinar
+- [AI discipline: UCLA's data foundation and framework for saying no](https://catalog.awsevents.com/widget/awsevents/reinvent2026/1788974324447001tJx4) (IND3315), AWS re:Invent, November 30, 2026, one of three speakers. **[Watch the recording](https://www.youtube.com/watch?v=nHM9tQUzJDc)**
+- From Use Case to Ecosystem: Governing Agentic AI at Scale, AWS Innovate New York State, October 20, 2026
+- Swift for AI: Developing Agents and MCP-Compatible Tools (DVT402), AWS Summit Washington, DC, July 1, 2026, with Bret Pontillo
+- [Hands-On Generative AI workshop](https://ieee-icad.org/icad-technical-program-2026-with-table/), IEEE ICAD 2026, June 11, 2026, co-led with Brian McCarthy
 
-🗓️ **Upcoming**
-* [AWS re:Invent 2026](https://registration.awsevents.com/flow/awsevents/reinvent2026/eventcatalog/page/eventcatalog?search=ind3315) — IND3315: *AI Discipline: UCLA's Data Foundation and Framework for Saying No*, Nov 30, Las Vegas
-* [AI Governance & Security: Building Trust in the Age of AI](https://carahevents.carahsoft.com/Event/Register/819384-csoft) — speaker, Carahsoft/AWS, November 4, 2026 · Corona del Mar, CA
+#### Recognition
 
-🎓 M.S. Computer Science (ML specialization), George Mason University
+- 2026 Platinum TFC Member, [AWS Technical Field Communities](https://www.credly.com/org/aws-technical-field-communities/badge/aws-tfc-platinum), Machine Learning and AI, December 2026
+- Top Gun Solutions Architect of the Quarter, Q3 2026, AWS State and Local Government and Education
 
-🔗 [LinkedIn](https://www.linkedin.com/in/adityalyfe/)
+#### Peer review
+
+- SciPy conference proceedings: [2023](https://github.com/scipy-conference/scipy_proceedings/pull/826), [2026](https://github.com/scipy-conference/scipy_proceedings/pull/1227)
+
+M.S. Computer Science, George Mason University. [LinkedIn](https://www.linkedin.com/in/adityalyfe)
